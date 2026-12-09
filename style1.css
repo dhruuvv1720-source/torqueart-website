@@ -1,0 +1,547 @@
+
+/* =================================
+   TORQUE ART - LUXURY WEBSITE
+================================= */
+
+:root {
+  --black: #090909;
+  --dark: #111111;
+  --gold: #c6a66b;
+  --white: #f4f1e9;
+  --grey: #999999;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  min-height: 85px;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #090909;
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.navbar nav {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar nav a {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #cccccc;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: var(--gold);
+}
+
+.nav-button {
+  font-size: 10px;
+  letter-spacing: 1px;
+  border: 1px solid var(--gold);
+  padding: 12px 18px;
+  color: var(--gold);
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: var(--gold);
+  color: #090909;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 650px;
+  height: 85vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  overflow: hidden;
+
+  background:
+    radial-gradient(ellipse at 75% 50%, #30281c 0%, transparent 35%),
+    linear-gradient(115deg, #090909 35%, #191919 100%);
+}
+
+.hero::after {
+  content: "TA";
+  position: absolute;
+  right: 5%;
+  top: 15%;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(200px, 35vw, 480px);
+  color: rgba(198,166,107,0.045);
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,0.3),
+    transparent
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(70px, 10vw, 125px);
+  line-height: 0.85;
+  letter-spacing: -3px;
+  font-weight: 500;
+}
+
+.hero h1 span,
+.intro h2 span,
+.section-heading h2 span,
+.banner h2 span,
+.about h2 span,
+.contact h2 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  color: #bcbcbc;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 30px 0;
+  max-width: 400px;
+}
+
+.gold-button {
+  display: inline-block;
+  background: var(--gold);
+  color: #090909;
+  padding: 16px 28px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.gold-button:hover {
+  background: #e1c28a;
+  transform: translateY(-3px);
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+
+/* INTRODUCTION */
+
+.intro {
+  text-align: center;
+  padding: 110px 20px;
+  background: #101010;
+}
+
+.intro h2,
+.about h2,
+.contact h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 6vw, 65px);
+  line-height: 1;
+  font-weight: 500;
+}
+
+.intro > p:last-child {
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 2;
+  max-width: 520px;
+  margin: 25px auto 0;
+}
+
+
+/* COLLECTION */
+
+.collection {
+  padding: 100px 7%;
+  background: var(--black);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 500;
+}
+
+.collection-note {
+  color: #777;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-bottom: 10px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px 25px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, #202020, #111111);
+  border: 1px solid #292929;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.image-placeholder {
+  position: relative;
+  color: #555;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+.product-image.has-image .image-placeholder {
+  display: none;
+}
+
+.product-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 3;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  background: rgba(0,0,0,0.7);
+  padding: 8px 11px;
+}
+
+.product-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 0;
+  border-bottom: 1px solid #252525;
+}
+
+.product-info h3 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.product-info p {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #888;
+  margin-top: 8px;
+}
+
+.enquire {
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.enquire:hover {
+  color: white;
+}
+
+
+/* BANNER */
+
+.banner {
+  min-height: 430px;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background:
+    radial-gradient(ellipse at center, #30291f, #101010 70%);
+  border-top: 1px solid #29241c;
+  border-bottom: 1px solid #29241c;
+}
+
+.banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: 500;
+}
+
+.banner p:not(.eyebrow) {
+  color: #aaa;
+  font-size: 12px;
+  margin: 20px 0 30px;
+  line-height: 1.8;
+}
+
+
+/* ABOUT */
+
+.about {
+  padding: 120px 20px;
+  text-align: center;
+  background: #101010;
+}
+
+.about > p:last-child {
+  max-width: 600px;
+  margin: 30px auto 0;
+  font-size: 13px;
+  line-height: 2.1;
+  color: #aaa;
+}
+
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+  padding: 110px 20px;
+  background: #090909;
+}
+
+.contact > p:not(.eyebrow) {
+  color: #999;
+  font-size: 13px;
+  margin: 25px 0 30px;
+}
+
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid #252525;
+  padding: 40px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+footer > p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .navbar nav {
+    gap: 15px;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .collection {
+    padding: 80px 5%;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .navbar nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .navbar nav a {
+    font-size: 9px;
+  }
+
+  .hero {
+    height: 650px;
+    min-height: 550px;
+    padding: 8% 6%;
+  }
+
+  .hero h1 {
+    font-size: 75px;
+  }
+
+  .hero-bottom {
+    left: 6%;
+    right: 6%;
+    font-size: 7px;
+  }
+
+  .intro {
+    padding: 80px 20px;
+  }
+
+  .collection {
+    padding: 75px 5%;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .collection-note {
+    margin-top: 15px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 12px;
+  }
+
+  .product-info {
+    display: block;
+  }
+
+  .product-info h3 {
+    font-size: 10px;
+  }
+
+  .product-info p {
+    font-size: 8px;
+  }
+
+  .enquire {
+    display: inline-block;
+    margin-top: 13px;
+  }
+
+  .image-placeholder {
+    font-size: 15px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .copyright {
+    font-size: 8px;
+  }
+}
