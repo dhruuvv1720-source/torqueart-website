@@ -562,6 +562,13 @@ footer > p {
 }
 
 /* Mobile logo */
+/* FOOTER LOGO SIZE FIX */
+
+footer .brand-logo img {
+    width: 80px !important;
+    height: 40px !important;
+    object-fit: contain;
+}
 
 @media {
     .logo img {
