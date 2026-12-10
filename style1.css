@@ -545,3 +545,26 @@ footer > p {
     font-size: 8px;
   }
 }
+
+/* TORQUE ART LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Mobile logo */
+
+@media (max-width: 768px) {
+    .logo img {
+        width: 115px;
+    }
+}
