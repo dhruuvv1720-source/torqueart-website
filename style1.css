@@ -563,7 +563,7 @@ footer > p {
 
 /* Mobile logo */
 
-@media (max-width: 768px) {
+@media {
     .logo img {
         width: 115px;
     }
