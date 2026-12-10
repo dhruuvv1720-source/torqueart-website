@@ -569,16 +569,24 @@ footer .brand-logo img {
     height: 50px !important;
     object-fit: contain;
 }
+/* FULL WIDTH TORQUE ART BANNER */
+
 .main-banner {
-    width: 100%;
-    background: #000;
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    padding: 0 !important;
     overflow: hidden;
+    background: #000;
 }
 
 .main-banner img {
-    width: 100%;
-    height: auto;
     display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    object-fit: contain !important;
+    margin: 0;
 }
 
 @media {
