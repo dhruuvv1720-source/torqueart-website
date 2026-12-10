@@ -555,7 +555,7 @@ footer > p {
 }
 
 .logo img {
-    width: 150px;
+    width: 200px;
     height: auto;
     object-fit: contain;
     display: block;
@@ -565,18 +565,18 @@ footer > p {
 /* FOOTER LOGO SIZE FIX */
 
 footer .brand-logo img {
-    width: 80px !important;
-    height: 40px !important;
+    width: 100px !important;
+    height: 50px !important;
     object-fit: contain;
 }
 .main-banner {
-    width: 100%;
+    width: 90%;
     background: #000;
     overflow: hidden;
 }
 
 .main-banner img {
-    width: 100%;
+    width: 90%;
     height: auto;
     display: block;
 }
