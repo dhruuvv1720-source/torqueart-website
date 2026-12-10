@@ -570,13 +570,13 @@ footer .brand-logo img {
     object-fit: contain;
 }
 .main-banner {
-    width: 90%;
+    width: 100%;
     background: #000;
     overflow: hidden;
 }
 
 .main-banner img {
-    width: 90%;
+    width: 100%;
     height: auto;
     display: block;
 }
