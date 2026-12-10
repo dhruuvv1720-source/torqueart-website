@@ -569,6 +569,17 @@ footer .brand-logo img {
     height: 40px !important;
     object-fit: contain;
 }
+.main-banner {
+    width: 100%;
+    background: #000;
+    overflow: hidden;
+}
+
+.main-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
 @media {
     .logo img {
